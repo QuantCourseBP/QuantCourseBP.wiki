@@ -14,9 +14,10 @@ First of all, let's start with setuping your own workspace. We need three instal
 
 ## What is Git?
 ...
-We use SSH to access our repositiory. It connects to the network in a secured way (i.e. encrypts the communication between endpoints), which allows us to use Git through the command line and GUIs more easily. With SSH setup, we don't need to login all the time connecting to the remote repository, the SSH key-based authentication does it for us.
+We use SSH to access our repositiory. It connects to the network in a secured way (i.e. encrypts the communication between endpoints), which allows us to use Git through the command line and GUIs more easily. With SSH setup, we don't need to login all the time connecting to the remote repository, the SSH public key-based authentication does it for us. But this key should be managed as a password, it should not be shared with anyone.
 
 How to setup SSH?
+    ssh-keygen -t ed25519
 
 
 We are going to have small Git sessions during the course, but here are the most important command of Git.
