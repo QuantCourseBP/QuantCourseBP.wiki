@@ -12,6 +12,8 @@ First of all, let's start with setuping your own workspace. We need three instal
 
 ## What is Git?
 
+##### UNDER CONSTRUCTION
+
 Git is a distributed version control system, which means that it gives us the possibility of working on the same code at the same time and merging these works smoothly. The source code that lives in Github is called the **remote repository**. Your project starts with cloning this remote repo to your own PC, which creates a local copy of it. 
 
 Working on this local copy doesn't effect the remote one as long as you would 
@@ -19,8 +21,8 @@ Working on this local copy doesn't effect the remote one as long as you would
 
 One key takeaway is that it's pretty hard to mess up things permanently in the repo, unless you know exactly how to do it. So don't be afraid of using Git.
 
+#####
 
-...
 Before you clone our remote repository, you need to setup the way of accessing it. We use **SSH** (Secure Shell) to do so. This protocol connects to the network in a secured way (i.e. encrypts the communication between endpoints), which allows us to use Git through the command line and GUIs more easily. With SSH setup, we don't need to login all the time connecting to the remote repository, the SSH public key-based authentication does it for us. But this key should be managed as a password, it should not be shared with anyone.
 
 ### How to setup SSH?
