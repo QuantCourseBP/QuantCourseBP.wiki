@@ -18,11 +18,19 @@ We use SSH to access our repositiory. It connects to the network in a secured wa
 
 ### How to setup SSH?
 To generate a SSH key pair, run the following command in command line. It will generate a public and a private key: the former will be placed in the remote repository and the later remains on your PC. If no other location is provided, it will create an `.ssh` folder under your user profile (on Windows: `%USERPROFILE%\.ssh`, on Linux: `~/.ssh`). For extra encryption to secure your private key on the computer, you can provide a passphrase to the keygen. But this can be annoying during the development, since this passphrase will be requested every time you try to access the remote repo. To avoid this, you can skip the passphrase creation by hitting `ENTER` without any input (twice because of the confirmation).
-If the `.ssh` folder is placed under your user or any safe location where no guests or other user on the PC can access it, you are good to go, it is unreachable.
+If the `.ssh` folder is placed under your user or any safe location where no guests or other user on the PC can access it, you are good to go, it is unreachable. with the `-C` option, you can name your ssh keypair (it is recommended to use only the Engligh alphabet).
 ```
-    ssh-keygen -t ed25519
+    ssh-keygen -t ed25519 -C <name-of-workstation>
 ```
-![image](https://user-images.githubusercontent.com/124628442/223326862-f7cb7f8e-6d45-43b7-817d-7ac86ed7d52e.png)
+![image](https://user-images.githubusercontent.com/124628442/223329937-396f31e7-53e6-4afd-97c0-12d1384ccdc4.png)
+
+To add the new key to your Github account, do the following:
+1. Go to Settings > SSH and GPG keys (in Access section) <br>
+    <img src="https://user-images.githubusercontent.com/124628442/223331980-8d4020d8-fbb2-4821-bd0d-f1f80cb6f51d.png" width="300">
+2. Click on 'New SSH key' button, and copy the content of your .ssh/id_ed25519.pub file as a key <br>
+    ![image](https://user-images.githubusercontent.com/124628442/223332771-b47ab7b2-a3eb-433b-936d-3376f9536966.png)
+3. Then click 'Add SSH key', which will ask you to identify yourself. Then you'll see your new key in the 'SSH keys' section. <br>
+    ![image](https://user-images.githubusercontent.com/124628442/223333620-7305fc8d-ee42-4df0-861e-b0a9e2316abc.png)
 
 
 
