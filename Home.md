@@ -18,11 +18,11 @@ We use SSH to access our repositiory. It connects to the network in a secured wa
 
 ### How to setup SSH?
 To generate a SSH key pair, run the following command in command line. It will generate a public and a private key: the former will be placed in the remote repository and the later remains on your PC. If no other location is provided, it will create an `.ssh` folder under your user profile. For extra encryption to secure your private key on the computer, you can provide a passphrase to the keygen. But this can be annoying during the development, since this passphrase will be requested every time you try to access the remote repo. To avoid this, you can skip the passphrase creation by hitting ENTER without any input (twice because of the confirmation).
-If the .ssh folder is placed under your user, no guests or other user on the PC should access it, which makes it somewhat unreachable.
+If the .ssh folder is placed under your user or any safe location where no guests or other user on the PC can access it, you are good to go, it is somewhat unreachable.
 ```
     ssh-keygen -t ed25519
 ```
-![image](https://user-images.githubusercontent.com/124628442/222971493-ce7aba89-b448-403a-998e-2c3ed1870fbb.png)
+![image](https://user-images.githubusercontent.com/124628442/223326862-f7cb7f8e-6d45-43b7-817d-7ac86ed7d52e.png)
 
 
 We are going to have small Git sessions during the course, but here are the most important command of Git.
