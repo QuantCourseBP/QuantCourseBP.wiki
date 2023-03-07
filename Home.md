@@ -17,13 +17,20 @@ First of all, let's start with setuping your own workspace. We need three instal
 We use SSH to access our repositiory. It connects to the network in a secured way (i.e. encrypts the communication between endpoints), which allows us to use Git through the command line and GUIs more easily. With SSH setup, we don't need to login all the time connecting to the remote repository, the SSH public key-based authentication does it for us. But this key should be managed as a password, it should not be shared with anyone.
 
 ### How to setup SSH?
-To generate a SSH key pair, run the following command in command line. It will generate a public and a private key: the former will be placed in the remote repository and the later remains on your PC. If no other location is provided, it will create an `.ssh` folder under your user profile. For extra encryption to secure your private key on the computer, you can provide a passphrase to the keygen. But this can be annoying during the development, since this passphrase will be requested every time you try to access the remote repo. To avoid this, you can skip the passphrase creation by hitting ENTER without any input (twice because of the confirmation).
-If the .ssh folder is placed under your user or any safe location where no guests or other user on the PC can access it, you are good to go, it is somewhat unreachable.
+To generate a SSH key pair, run the following command in command line. It will generate a public and a private key: the former will be placed in the remote repository and the later remains on your PC. If no other location is provided, it will create an `.ssh` folder under your user profile (on Windows: `%USERPROFILE%\.ssh`, on Linux: `~/.ssh`). For extra encryption to secure your private key on the computer, you can provide a passphrase to the keygen. But this can be annoying during the development, since this passphrase will be requested every time you try to access the remote repo. To avoid this, you can skip the passphrase creation by hitting `ENTER` without any input (twice because of the confirmation).
+If the `.ssh` folder is placed under your user or any safe location where no guests or other user on the PC can access it, you are good to go, it is unreachable.
 ```
     ssh-keygen -t ed25519
 ```
 ![image](https://user-images.githubusercontent.com/124628442/223326862-f7cb7f8e-6d45-43b7-817d-7ac86ed7d52e.png)
 
+
+
+### Cloning our repository
+
+...
+
+### The most important Git commands
 
 We are going to have small Git sessions during the course, but here are the most important command of Git.
 
