@@ -11,9 +11,17 @@ First of all, let's start with setuping your own workspace. We need three instal
         * On page _Adjusting your PATH environment_: select 'Git from the command line and also from 3rd-party software', this will allow you to use Windows Command Prompt besides Git Bash (it is recommended for those who are more familiar with Windows, and would use Ctrl-C/Ctrl-V and Windows commands).
 
 ## What is Git?
+
+Git is a distributed version control system, which means that it gives us the possibility of working on the same code at the same time and merging these works smoothly. The source code that lives in Github is called the **remote repository**. Your project starts with cloning this remote repo to your own PC, which creates a local copy of it. 
+
+Working on this local copy doesn't effect the remote one as long as you would 
 ...
 
-We use SSH to access our repositiory. It connects to the network in a secured way (i.e. encrypts the communication between endpoints), which allows us to use Git through the command line and GUIs more easily. With SSH setup, we don't need to login all the time connecting to the remote repository, the SSH public key-based authentication does it for us. But this key should be managed as a password, it should not be shared with anyone.
+One key takeaway is that it's pretty hard to mess up things permanently in the repo, unless you know exactly how to do it. So don't be afraid of using Git.
+
+
+...
+Before you clone our remote repository, you need to setup the way of accessing it. We use **SSH** (Secure Shell) to do so. This protocol connects to the network in a secured way (i.e. encrypts the communication between endpoints), which allows us to use Git through the command line and GUIs more easily. With SSH setup, we don't need to login all the time connecting to the remote repository, the SSH public key-based authentication does it for us. But this key should be managed as a password, it should not be shared with anyone.
 
 ### How to setup SSH?
 To generate a SSH key pair, run the following command in command line. It will generate a public and a private key: the former will be placed in the remote repository and the later remains on your PC. If no other location is provided, it will create an `.ssh` folder under your user profile (on Windows: `%USERPROFILE%\.ssh`, on Linux: `~/.ssh`). For extra encryption to secure your private key on the computer, you can provide a passphrase to the keygen. But this can be annoying during the development, since this passphrase will be requested every time you try to access the remote repo. To avoid this, you can skip the passphrase creation by hitting `ENTER` without any input (twice because of the confirmation).
@@ -34,7 +42,8 @@ To add the new key to your Github account, do the following:
 
 ### Cloning our repository
 
-...
+
+git clone is used to get a local copy of our remote repository.
 
 1. Go to the opening page of our repository, where you'll see the source code of our `master` branch. Click on '<> Code' button <br>
     <img src="https://user-images.githubusercontent.com/124628442/223338265-afc57def-fc1e-4fce-89b8-892cfafe71be.png" width="600">
@@ -47,7 +56,6 @@ To add the new key to your Github account, do the following:
     * for Unix shell [here](https://mally.stanford.edu/~sr/computing/basic-unix.html)
 4. Make the `git clone` command <br>
     ![image](https://user-images.githubusercontent.com/124628442/223338986-9da598dc-25b8-42b4-b4ce-f26762031e7e.png)
-
 
 ...
 
