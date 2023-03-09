@@ -35,9 +35,9 @@ If the `.ssh` folder is placed under your user or any safe location where no gue
 
 To add the new key to your Github account, do the following:
 1. Go to Settings > SSH and GPG keys (in Access section) <br>
-    <img src="https://user-images.githubusercontent.com/124628442/223331980-8d4020d8-fbb2-4821-bd0d-f1f80cb6f51d.png" width="250">
+    <kbd><img src="https://user-images.githubusercontent.com/124628442/223331980-8d4020d8-fbb2-4821-bd0d-f1f80cb6f51d.png" width="250"></kbd>
 2. Click on 'New SSH key' button, and copy the content of your .ssh/id_ed25519.pub file as a key <br>
-    <img src="https://user-images.githubusercontent.com/124628442/223332771-b47ab7b2-a3eb-433b-936d-3376f9536966.png" width="500">
+    <kbd><img src="https://user-images.githubusercontent.com/124628442/223332771-b47ab7b2-a3eb-433b-936d-3376f9536966.png" width="500"></kbd>
 3. Then click 'Add SSH key', which will ask you to identify yourself. Then you'll see your new key in the 'SSH keys' section. <br>
     <img src="https://user-images.githubusercontent.com/124628442/223333620-7305fc8d-ee42-4df0-861e-b0a9e2316abc.png" width="600">
 
@@ -48,7 +48,7 @@ To add the new key to your Github account, do the following:
 git clone is used to get a local copy of our remote repository.
 
 1. Go to the opening page of our repository, where you'll see the source code of our `master` branch. Click on '<> Code' button <br>
-    <img src="https://user-images.githubusercontent.com/124628442/223338265-afc57def-fc1e-4fce-89b8-892cfafe71be.png" width="600">
+    <kbd><img src="https://user-images.githubusercontent.com/124628442/223338265-afc57def-fc1e-4fce-89b8-892cfafe71be.png" width="600"></kbd>
 2. Choose 'SSH' from cloning options, and copy the path from there. <br>
     <img src="https://user-images.githubusercontent.com/124628442/223338512-e2426286-2a5f-4a77-9d4e-f306eb03fe08.png" width="250">    
 3. Open a command line and navigate to the place where you would like to setup your repo e.g. `C:\Git` for Windows. <br>
