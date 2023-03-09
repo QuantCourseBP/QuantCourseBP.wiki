@@ -56,8 +56,16 @@ git clone is used to get a local copy of our remote repository.
     * for Windows Command line [here](https://www.digitalcitizen.life/command-prompt-how-use-basic-commands/) (other way to open a command prompt is to navigate to the folder in File explorer, click into the Address bar, type `cmd` and hit `ENTER`) <br>
         <img src="https://user-images.githubusercontent.com/124628442/223342446-1585ef8e-b602-4cca-9323-78e05879d5f5.png" width="500">        
     * for Unix shell [here](https://mally.stanford.edu/~sr/computing/basic-unix.html)
-4. Make the `git clone` command <br>
+4. Make the `git clone` command. If you connect to this repo for the first time, you'll need to confirm that you want to connect to the GitHub host. After that, GitHub will be added to your SSH config as a known host. <br>
     ![image](https://user-images.githubusercontent.com/124628442/223338986-9da598dc-25b8-42b4-b4ce-f26762031e7e.png)
+
+
+After cloning, let's setup your user information. Navigate to your new Git repository in command line, and run the following two commands. This will setup a global gitconfig under your user profile, and add these info.
+```
+    git config --global user.email "you@example.com"
+    git config --global user.name "Your Name"
+```
+<img src="https://user-images.githubusercontent.com/124628442/223944368-572c4504-0085-403c-9ec4-f1ed6b320717.png" width="800">
 
 ...
 
