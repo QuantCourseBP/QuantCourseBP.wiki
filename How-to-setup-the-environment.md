@@ -39,7 +39,7 @@ To add the new key to your Github account, do the following:
 2. Click on 'New SSH key' button, and copy the content of your .ssh/id_ed25519.pub file as a key <br>
     <kbd><img src="https://user-images.githubusercontent.com/124628442/223332771-b47ab7b2-a3eb-433b-936d-3376f9536966.png" width="500"></kbd>
 3. Then click 'Add SSH key', which will ask you to identify yourself. Then you'll see your new key in the 'SSH keys' section. <br>
-    <img src="https://user-images.githubusercontent.com/124628442/223333620-7305fc8d-ee42-4df0-861e-b0a9e2316abc.png" width="600">
+    <kbd><img src="https://user-images.githubusercontent.com/124628442/223333620-7305fc8d-ee42-4df0-861e-b0a9e2316abc.png" width="600"></kbd>
 
 
 ### Cloning our repository
