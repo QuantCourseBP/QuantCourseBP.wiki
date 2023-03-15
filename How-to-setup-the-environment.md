@@ -49,11 +49,20 @@ If the `.ssh` folder is placed under your user or any safe location where no gue
 
 To add the new key to your Github account, do the following:
 1. Go to Settings > SSH and GPG keys (in Access section) <br>
-    <kbd><img src="https://user-images.githubusercontent.com/124628442/223331980-8d4020d8-fbb2-4821-bd0d-f1f80cb6f51d.png" width="250"></kbd>
+    <details>
+    <summary> Picture </summary>
+        <kbd><img src="https://user-images.githubusercontent.com/124628442/223331980-8d4020d8-fbb2-4821-bd0d-f1f80cb6f51d.png" width="250"></kbd>
+    </details>
 2. Click on 'New SSH key' button, and copy the content of your .ssh/id_ed25519.pub file as a key <br>
-    <kbd><img src="https://user-images.githubusercontent.com/124628442/223332771-b47ab7b2-a3eb-433b-936d-3376f9536966.png" width="500"></kbd>
+    <details>
+    <summary> Picture </summary>
+        <kbd><img src="https://user-images.githubusercontent.com/124628442/223332771-b47ab7b2-a3eb-433b-936d-3376f9536966.png" width="500"></kbd>
+    </details>
 3. Then click 'Add SSH key', which will ask you to identify yourself. Then you'll see your new key in the 'SSH keys' section. <br>
-    <kbd><img src="https://user-images.githubusercontent.com/124628442/223333620-7305fc8d-ee42-4df0-861e-b0a9e2316abc.png" width="600"></kbd>
+    <details>
+    <summary> Picture </summary>
+        <kbd><img src="https://user-images.githubusercontent.com/124628442/223333620-7305fc8d-ee42-4df0-861e-b0a9e2316abc.png" width="600"></kbd>
+    </details>
 
 
 ### Cloning our repository
