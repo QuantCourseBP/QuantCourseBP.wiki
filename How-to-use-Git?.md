@@ -1,1 +1,3 @@
 ...
+
+- add Git to PATH
