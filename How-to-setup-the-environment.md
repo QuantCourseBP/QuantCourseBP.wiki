@@ -102,10 +102,11 @@ We are going to have small Git sessions during the course, but here are the most
 
 ## How to setup the Python environment?
 
-Before proceeding to the environment setup, make sure you can access the `python` script from the command line. Navigate to your new QuantCourseBP git repository in command line, and type in 'python'. It should start your Python engine (with the recommended version), which is actually a Python console where you can evaulate simple commands and calculations.
+Before proceeding to the environment setup, make sure you can access the `python` script from the command line. Navigate to your new QuantCourseBP git repository in command line, and type in 'python'. It should start your Python engine (with the recommended version), which is actually a Python console where you can evaulate simple commands and calculations. Run `exit()` or `quit()` to return to command line.
+
 If you have multiple Python versions, ....
 
-![image](https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/e50b0a76-5d7a-41fa-b545-9e632cfcd113)
+<img src="https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/e50b0a76-5d7a-41fa-b545-9e632cfcd113.png" width="600">
 
 
 ### Create our virtual env
