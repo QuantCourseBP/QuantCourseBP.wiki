@@ -12,23 +12,7 @@ First of all, let's start with setuping your own workspace. We need three instal
         * On page _Choosing the default editor used by Git_: select Notepad or Notepad++ (if you have it). We only recommend to use the default editor Vim, if you already know how to use it, otherwise it is pretty hard to learn. (it is quite an ancient editor, 30+ years old)
         * On page _Adjusting your PATH environment_: select 'Git from the command line and also from 3rd-party software', this will allow you to use Windows Command Prompt besides Git Bash (it is recommended for those who are more familiar with Windows, and would use Ctrl-C/Ctrl-V and Windows commands).
 
-## What is Git?
-
-xxxxxxxxxxxxxxxx UNDER CONSTRUCTION
-
-Git is a distributed version control system, which means that it gives us the possibility of working on the same code at the same time and merging these works smoothly. The source code that lives in Github is called the **remote repository**. Your project starts with cloning this remote repo to your own PC, which creates a local copy of it. 
-
-The concept that Git introduced to parallelize the code development is the **branching** workflow. The central code lives on the so-called **master branch**. A branch is basically a series of code snippets or code changes that we put on each other like lego bricks, which we call as **commits**. I.e. a commit contains what changed compared to the previous state.
-
-Each development is done on a so-called **feature branch**, which is branched out from master at a certain point of the commit history.
-
-
-Working on this local copy doesn't effect the remote one as long as you would 
-...
-
-One key takeaway is that it's pretty hard to mess up things permanently in the repo, unless you know exactly how to do it. So don't be afraid of using Git.
-
-xxxxxxxxxxxxxxxx
+## How to setup Git?
 
 ### How to setup SSH
 
@@ -69,7 +53,6 @@ To add the new key to your Github account, do the following:
 
 ### Cloning our repository
 
-
 git clone is used to get a local copy of our remote repository.
 
 1. Go to the opening page of our repository, where you'll see the source code of our `master` branch. Click on '<> Code' button <br>
@@ -92,13 +75,6 @@ After cloning, let's setup your user information. Navigate to your new Git repos
 ```
 <img src="https://user-images.githubusercontent.com/124628442/223944368-572c4504-0085-403c-9ec4-f1ed6b320717.png" width="800">
 
-...
-
-### The most important Git commands
-
-We are going to have small Git sessions during the course, but here are the most important command of Git.
-
-....
 
 ## How to setup the Python environment?
 
@@ -110,7 +86,6 @@ If you have multiple Python versions, ....
 
 
 ### Create our virtual env
-
 
 
 ![image](https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/7271078b-d54e-4bc2-b55d-c7c2f06db0bf)
