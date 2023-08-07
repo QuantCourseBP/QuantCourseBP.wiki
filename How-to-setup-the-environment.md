@@ -112,3 +112,6 @@ If you have multiple Python versions, ....
 ### Create our virtual env
 
 
+
+![image](https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/7271078b-d54e-4bc2-b55d-c7c2f06db0bf)
+
