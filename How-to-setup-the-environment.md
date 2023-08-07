@@ -93,5 +93,6 @@ In the root of your new local repository, you'll find a script called `create_en
 
 
 When you open Jupyter Notebook from your virtual env, and Jupyter asks to specify a kernel, select the one that the batch created for you.
+
 <img src="https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/7271078b-d54e-4bc2-b55d-c7c2f06db0bf" width="600"> 
 
