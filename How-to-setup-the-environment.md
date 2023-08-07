@@ -87,12 +87,11 @@ If you have multiple Python versions, ....
 
 ### Create our virtual env
 
-In the root of your new local repository, you'll find a script called `create_env.bat` which is going to build the whole virtual environment for you. Open a command line from the repository, and run it
+In the root of your new local repository, you'll find a script called `create_env.bat` which is going to build the whole virtual environment for you. Open a command line from the repository, and run it. It will create a new dir called `venv_quant_course_v39` which contains the build Python core and packages.
 
-| ----- | ----- |
-|<img src="https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/ded25e15-78ae-49fd-b1ce-d3104262116e" width="500"> | <img src="https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/9e1fd2f3-8b35-4d9b-b1ec-d258c979ee9c" width="250">|
-| ----- | ----- |
+ <img src="https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/ded25e15-78ae-49fd-b1ce-d3104262116e" width="550">   <img src="https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/9e1fd2f3-8b35-4d9b-b1ec-d258c979ee9c" width="200"> 
 
 
-![image](https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/7271078b-d54e-4bc2-b55d-c7c2f06db0bf)
+When you open Jupyter Notebook from your virtual env, and Jupyter asks to specify a kernel, select the one that the batch created for you.
+<img src="https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/7271078b-d54e-4bc2-b55d-c7c2f06db0bf" width="600"> 
 
