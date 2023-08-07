@@ -87,7 +87,10 @@ If you have multiple Python versions, ....
 
 ### Create our virtual env
 
-In the root of your new local repository, you'll find a script called 
+In the root of your new local repository, you'll find a script called `create_env.bat` which is going to build the whole virtual environment for you. Open a command line from the repository, and run it
+
+<kbd><img src="https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/ded25e15-78ae-49fd-b1ce-d3104262116e" width="400"></kbd>
+
 
 ![image](https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/7271078b-d54e-4bc2-b55d-c7c2f06db0bf)
 
