@@ -95,7 +95,7 @@ To activate the new virtual and and start Jupyter, simpy run ´start_jupyter.bat
 
 <img src="https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/4746abea-8cb8-45b6-9097-91fac51453ff" width="700">
 
-When you open Jupyter Notebook from your virtual env, and Jupyter asks to specify a kernel, select the one that the batch created for you.
+When you open a Jupyter Notebook from your virtual env, and Jupyter asks to specify a kernel, select the one that the batch created for you.
 
 <img src="https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/7271078b-d54e-4bc2-b55d-c7c2f06db0bf" width="600"> 
 
