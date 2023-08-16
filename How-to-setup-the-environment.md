@@ -21,7 +21,7 @@ First of all, we need three installation: Python as an engine, PyCharm as an IDE
 Before you clone our remote repository, you need to setup the way of accessing it. We use **SSH** (Secure Shell) to do so. To generate a SSH key pair, run the following command in command line.
 
 <details>
-<summary> <h4>Click for more details: What is SSH, and why do we need it?</h4> </summary>
+<summary> <b>Click for more details: What is SSH, and why do we need it?</b> </summary>
 <br>
 
 The SSH protocol connects to the network in a secured way (i.e. encrypts the communication between endpoints), which allows us to use Git through the command line and GUIs more easily. With SSH setup, we don't need to login all the time connecting to the remote repository, the SSH public key-based authentication does it for us. But this key should be managed as a password, it should not be shared with anyone.
