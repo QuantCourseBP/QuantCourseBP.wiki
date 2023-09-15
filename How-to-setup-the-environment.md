@@ -2,7 +2,7 @@
 
 First of all, we need three installation: Python as an engine, PyCharm as an IDE (integrated development environment) for Python, and Git for version tracking. After all this setup, you'll be able to checkout our code repository to start your journey!
 1. **Python**: we use Python 3.9 
-    * for Windows users: Python 3.9 is supported only above Windows 7, and a recommended version 3.9.13 can be downloaded from here: https://www.python.org/downloads/release/python-3913/ In case, you would look for a different subversion, check this page: https://www.python.org/downloads/windows/ (we recommend to download in .exe extension for first time users)
+    * for Windows users: Python 3.9 is supported only above Windows 7, and a recommended version 3.9.13 can be downloaded from here: https://www.python.org/downloads/release/python-3913/  [ https://www.python.org/downloads/release/python-3913/]( https://www.python.org/downloads/release/python-3913/)In case, you would look for a different subversion, check this page: https://www.python.org/downloads/windows/ (we recommend to download in .exe extension for first time users)
         * on the starting page of installer, it is recommended to check 'Add Python 3.9 to PATH' to be able to use *python* from command line
         * proceed with fast install with the 'Install Now' option (no customization is needed)
     * for Linux Users:
