@@ -1,4 +1,4 @@
-# Setup your own workspace .
+# Setup your own workspace
 
 First of all, we need three installation: Python as an engine, PyCharm as an IDE (integrated development environment) for Python, and Git for version tracking. After all this setup, you'll be able to checkout our code repository to start your journey!
 1. **Python**: we use Python 3.9 
