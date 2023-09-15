@@ -110,4 +110,4 @@ You are done with the env setup! :blush:
 # Trouble-shooting
 
 - python is not found
-...
+... .
