@@ -1,6 +1,6 @@
------ UNDER CONSTRUCTION -----
+## How to setup Git?
 
-- add Git to PATH
+- TODO: add Git to PATH
 
 ## What is Git?
 
