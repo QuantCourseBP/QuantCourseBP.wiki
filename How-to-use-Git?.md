@@ -18,11 +18,13 @@ Working on this local copy doesn't effect the remote one as long as you would
 
 One key takeaway is that it's pretty hard to mess up things permanently in the repo, unless you know exactly how to do it. So don't be afraid of using Git.
 
-...
 
 ### The most important Git commands
 
 We are going to have small Git sessions during the course, but here are the most important command of Git.
 
-....
+<img src="https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/411437b7-ced0-48d4-9098-c24d8fc9506b" width="800">
+
+...
+
 
