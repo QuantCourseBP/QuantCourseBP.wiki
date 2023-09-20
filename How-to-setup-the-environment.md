@@ -95,7 +95,9 @@ In the root of your new local repository, you'll find a script called `create_en
 
 To activate the new virtual and and start Jupyter, simpy run ´start_jupyter.bat´ on the root.
 
-<img src="https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/4746abea-8cb8-45b6-9097-91fac51453ff" width="700">
+Because of incompatibility issues, we keep using to old Jupyter notebook, but this brings up a warning each time you start the environment. Please, ignore this warning and don't update the Notebook 7.
+
+<img src="https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/2cdf4781-56e3-4704-8502-3d933fa464a0" width="700">
 
 When you open a Jupyter Notebook from your virtual env, and Jupyter asks to specify a kernel, select the one that the batch created for you.
 
