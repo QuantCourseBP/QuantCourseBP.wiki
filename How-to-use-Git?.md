@@ -1,6 +1,7 @@
-## How to setup Git?
+Learn more about Git: [https://learngitbranching.js.org/](https://learngitbranching.js.org/)
+We recommend to start with 'Remote' tab.
 
-- TODO: add Git to PATH
+<img src="https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/a30b8b5a-5440-4594-ad61-2b118fa1088c" width="400">
 
 ## What is Git?
 
