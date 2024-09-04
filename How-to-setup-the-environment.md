@@ -93,7 +93,7 @@ In the root of your new local repository, you'll find a script called `create_en
 
  <img src="https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/ded25e15-78ae-49fd-b1ce-d3104262116e" width="550">   <img src="https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/f3bcdf8d-31f9-4e33-a7ea-461758c5bf71" width="200"> 
 
-To activate the new virtual and and start Jupyter, simpy run ´start_jupyter.bat´ on the root.
+To activate the new virtual and and start Jupyter, simply run ´start_jupyter.bat´ on the root.
 
 Because of incompatibility issues, we keep using to old Jupyter notebook, but this brings up a warning each time you start the environment. Please, ignore this warning and don't update the Notebook 7.
 
