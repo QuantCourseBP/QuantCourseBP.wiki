@@ -9,6 +9,7 @@ Using Git is massive part of our course, if you are completely new to it, here i
 Or you can check Interactive Git here: [https://learngitbranching.js.org/](https://learngitbranching.js.org/)
 
 (We recommend to start with 'Remote' tab.)
+
 <img src="https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/a30b8b5a-5440-4594-ad61-2b118fa1088c" width="400">
 
 
