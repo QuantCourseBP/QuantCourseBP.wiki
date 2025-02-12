@@ -1,6 +1,6 @@
 ## What is Git?
 
-Git is a distributed version control system, which means that it gives us the possibility of working on the same code at the same time and merging these works smoothly. The source code that lives in Github is called the `remote repository**. Your project starts with cloning this remote repo to your own PC, which creates a local copy of it. 
+Git is a distributed version control system, which means that it gives us the possibility of working on the same code at the same time and merging these works smoothly. The source code that lives in Github is called the `remote repository`. Your project starts with cloning this remote repo to your own PC, which creates a local copy of it. 
 
 The concept that Git introduced to parallelize the code development is the `branching` workflow. The central code lives on the so-called `master branch`. A branch is basically a series of code snippets or code changes that we put on each other like lego bricks, which we call as `commits`. I.e. a commit contains what changed compared to the previous state.
 
