@@ -1,9 +1,3 @@
-Learn more about Git: [https://learngitbranching.js.org/](https://learngitbranching.js.org/)
-
-We recommend to start with 'Remote' tab.
-
-<img src="https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/a30b8b5a-5440-4594-ad61-2b118fa1088c" width="400">
-
 ## What is Git?
 
 Git is a distributed version control system, which means that it gives us the possibility of working on the same code at the same time and merging these works smoothly. The source code that lives in Github is called the **remote repository**. Your project starts with cloning this remote repo to your own PC, which creates a local copy of it. 
