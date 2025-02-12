@@ -8,6 +8,7 @@ Each development is done on a so-called `feature branch`, which is branched out 
 
 Working on this local copy doesn't effect the remote repository till you explicitly ask Git to do so. **One key takeaway** is that it's pretty hard to mess up things permanently in the repo, unless you know exactly how to do it. So don't be afraid of using Git.
 
+Along the way, [Git Glossary](https://git-scm.com/docs/gitglossary) could be a good source to learn a bit of Git terminology.
 
 ### The structure of a Git project
 
