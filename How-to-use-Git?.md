@@ -86,7 +86,18 @@ Display paths that have diffs either to the HEAD (committed code of the currenlt
 
 
 
-* `git add -u` <br>
+* `git add` <br>
+Stages the specified files. It can be performed as many times you need before a commit. <br><br>
+Options:
+    * `git add -u`
+    Stages all the diffs in the tracked files.
+    * `git add <paths-of-files>`
+    Stages all the specified files or all files in the specified folders, including untracked files. Paths need to be separated by spaces.
+    <img src="https://github.com/user-attachments/assets/f330aa98-0fa7-40b4-b863-ef23abcd92d2" width="400"> <br>
+    *E.g. on the above screenshot, the tracked 'requirements.txt' is staged which appears as a 'modified' file in the staging area, and the untracked 'kutya.txt' is staged as well which appears as a 'new file'.*
+
+
+
 
 * `git diff` <br>
 
