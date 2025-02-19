@@ -123,7 +123,7 @@ You are done with the env setup! :blush:
 
 # Trouble-shooting
 
-* `fatal: Could not read from remote repository.`
+* `fatal: Could not read from remote repository.` <br>
 This is a sign that your SSH is not setup correctly, because GitHub cannot authenticate you. <br>
     <img src="https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/1577e88b-c5e3-493e-ab9b-e8de272d585f" width="500">
 
