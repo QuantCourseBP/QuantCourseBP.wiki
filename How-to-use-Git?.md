@@ -128,9 +128,14 @@ List branches which were already checked-out locally. <br>
 <br>
 
 * `git pull` <br>
+This is a composite command: first it fetches information from the remote repository (here we connect to the network), and then **only on the currently checked-out branch**, merges the fetched commits to the local version of the branch. <br>
+:star: This is the step where refresh the knowledge of your local Git repository with the latest happenings in the remote and you can pick up the changes of others.
+
+<br>
 
 * `git push` <br>
-
-
-
-> 
+Publish your commits to the remote repository. After this command, you can check your contribution via GitHub and it will be available for others to checkout. <br><br>
+Options:
+    * `git push -u origin <your-branch-name>` <br>
+    You need to use this when you have a completely new branch locally, which was not yet pushed to the remote. `-u` translates to '--set-upstream', and with this command, you tell Git what branch needs to be created on the remote and to connect your local branch with it.
+    <img src="https://github.com/user-attachments/assets/46e0003b-2bf1-4ee2-9707-e60fd11066a2" width="500"> <br>
