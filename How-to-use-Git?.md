@@ -12,14 +12,22 @@ Along the way, [Git Glossary](https://git-scm.com/docs/gitglossary) could be a g
 
 ### The structure of a Git project
 
-* REMOTE repository
+* REMOTE repository: <br>
 The online library hosted by Github which is available through the network.
-* LOCAL repository:
-This is the local copy of the remote repository which does not require network connection to work with. (Actually, only connect to the remote repo when you explicitly request.)
-    * **Working directory**: This is the set of files/folders that you see in your new cloned directory. These are your local ''working'' copies of the files that are accessible. If you do any change in these files, you started to make changes in your working directory.
-    * **Repository**: Let's say it is represented by the `.git` folder in your local folder (which can be hidden, but you can see if you allow hidden file/folder view). It contains all the necessary information for the version controlling e.g. references, branches, hook to the remote etc. (see details later). Whenever you checkout something or publish something, you interact first with the local repository, and then it connects to the remote one.
-    * **Staging Area**: Whatever is ready to be published i.e. to be wrapped in a commit, can be put in a prepared state. The code changes that you 'stage' would still be uncommitted, but won't be considered e.g. when you check the diffs in your working directory (example can be found later). Anything you would like to wrap in the next commit, need to be staged first.
 
+* LOCAL repository: <br>
+This is the local copy of the remote repository which does not require network connection to work with. (Actually, only connect to the remote repo when you explicitly request.)
+    * **Working directory**: <br>
+This is the set of files/folders that you see in your new cloned directory. These are your local ''working'' copies of the files that are accessible. If you do any change in these files, you started to make changes in your working directory. <br>
+
+    * **Repository**: <br>
+Let's say it is represented by the `.git` folder in your local folder (which can be hidden, but you can see if you allow hidden file/folder view). It contains all the necessary information for the version controlling e.g. references, branches, hook to the remote etc. (see details later). Whenever you checkout something or publish something, you interact first with the local repository, and then it connects to the remote one. <br>
+
+    * **Staging Area**: <br>
+Whatever is ready to be published i.e. to be wrapped in a commit, can be put in a prepared state. The code changes that you 'stage' would still be uncommitted, but won't be considered e.g. when you check the diffs in your working directory (example can be found later). Anything you would like to wrap in the next commit, need to be staged first.
+
+Important to note that **Git does not track folders, only files**. Adding an empty directory won't be a change which Git recognizes.
+Any files in your working directory can have two states: either `tracked` or `untracked`. If a files is 'tracked' it means that Git knows about it and its history, so any change you made within this file would be detected by Git. On the other hand, 'untracked' files are not yet known by Git, it does now follow changes in these files. To turn an untracked file to a tracked one, you need to stage it. 
 
 <img src="https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/411437b7-ced0-48d4-9098-c24d8fc9506b" width="800">
 
