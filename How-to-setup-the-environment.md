@@ -123,10 +123,10 @@ You are done with the env setup! :blush:
 
 * `fatal: Could not read from remote repository.`
 This is a sign that your SSH is not setup correctly, because GitHub cannot authenticate you.
-<img src="https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/1577e88b-c5e3-493e-ab9b-e8de272d585f" width="500">
+    <img src="https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/1577e88b-c5e3-493e-ab9b-e8de272d585f" width="500">
 
 
-
+<br>
 
 TO BE ADDED
 - python is not found
