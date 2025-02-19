@@ -143,6 +143,7 @@ Options:
     You need to use this when you have a completely new branch locally, which was not yet pushed to the remote. `-u` translates to '--set-upstream', and with this command, you tell Git what branch needs to be created on the remote and to connect your local branch with it. <br>
     <img src="https://github.com/user-attachments/assets/46e0003b-2bf1-4ee2-9707-e60fd11066a2" width="600"> <br>
 
+<br>
 
 ## For advanced users
 
