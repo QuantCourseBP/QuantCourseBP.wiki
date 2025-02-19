@@ -5,6 +5,8 @@ Table of content:
     * [File tracking](#file-tracking)
 * [The most important Git commands](#the-most-important-git-commands)
 
+<br>
+
 ## What is Git?
 
 Git is a distributed version control system, which means that it gives us the possibility of working on the same code at the same time and merging these works smoothly. The source code that lives in Github is called the `remote repository` (which is most of the time referred as `origin`, in this project as well). Your project starts with cloning this remote repo to your own PC, which creates a local copy of it. 
