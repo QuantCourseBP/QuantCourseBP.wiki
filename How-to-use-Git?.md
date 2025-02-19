@@ -53,8 +53,15 @@ Let's see what are the most frequently used commands of Git.
 
 `git status` <br>
 
-`git log` <br>
-`git log` <br>
-`git log` <br>
+`git ` <br>
+
+`git ` <br>
+
+`git ` <br>
+
+`git ` <br>
+
+`git ` <br>
+`git ` <br>
 
 
