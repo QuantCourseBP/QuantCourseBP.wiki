@@ -12,6 +12,9 @@ Along the way, [Git Glossary](https://git-scm.com/docs/gitglossary) could be a g
 
 ### The structure of a Git project
 
+* LOCAL repository:
+This is the local copy of the remote
+
 <img src="https://github.com/QuantCourseBP/QuantCourseBP/assets/124628442/411437b7-ced0-48d4-9098-c24d8fc9506b" width="800">
 
 ### The most important Git commands
