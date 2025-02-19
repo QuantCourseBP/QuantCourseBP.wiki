@@ -1,6 +1,6 @@
 Table of content:
 
--[Setup your own workspace](#how-to-setup-your-own-workspace)
+* [Setup your own workspace](#how-to-setup-your-own-workspace)
 
 # Setup your own workspace
 
