@@ -48,6 +48,7 @@ Any files in your working directory can have two states: either `tracked` or `un
 
 *For example, on the above screenshot, the changed tracked files are listed under the 'Changes not staged for commit', while the untracked files (which must be staged to become tracked) are showed under 'Untracked files'.*
 
+<br>
 
 ### The most important Git commands
 
@@ -74,13 +75,12 @@ Options:
 Show the commit log on the HEAD branch. Useful when you need to identify a commit or need to see the different branch states. For each commit, Git generates a unique, 40-character long hash called the `commit hash`.
 <img src="https://github.com/user-attachments/assets/faf7c891-9f23-4388-b63e-74b53c5031e9" width="600"> <br>
 
+<br>
 
 * `git status` <br>
 Display paths that have diffs either to the HEAD (committed code of the currenlty check-out branch) or the staging area. Untracked files are also listed. <br>
 <img src="https://github.com/user-attachments/assets/58c202ad-a183-457e-b156-38f9c9a6b597" width="400"> <br>
-*E.g. on the above screenshot, the files under 'Changes to be committed' are the staged files, the ones 'Changes not staged for commit' are the unstaged diffs, and the untracked files are also shown.*
-
-
+*E.g. on the above screenshot, the files under 'Changes to be committed' are the staged files, the ones 'Changes not staged for commit' are the unstaged diffs, and the untracked files are listed on the bottom.*
 
 <br>
 
