@@ -66,6 +66,7 @@ Update the working directory completely to another branch. <br><br>
 Options:
     * `git checkout -b <new-branch-name>` <br>
     Create a new branch, copying the history of the currently checked-out branch. <br>
+    :exclamation: Try to figure out something unique for your branch name, to be able to find and identify it easier (like adding the date of creation or a ticket number to it e.g. *add_bsm_presenation_20250219* or *CEQA-1234_refactor_module_loading*)
     <img src="https://github.com/user-attachments/assets/3062349f-1fef-46b2-bf38-7e1ec144d425" width="500"> <br>
 
 > :white_check_mark: The top commit of the currently checked-out branch is usually referred as `HEAD`.
@@ -121,9 +122,10 @@ Create a commit from the changes in the staging area with the given commit messa
 <br>
 
 * `git branch` <br>
-List branches which were already checked-out locally. 
-<img src="https://github.com/user-attachments/assets/caa5f70b-d774-40a1-a96a-9305dfa3f2d4" width="400"> <br>
+List branches which were already checked-out locally. <br>
+<img src="https://github.com/user-attachments/assets/caa5f70b-d774-40a1-a96a-9305dfa3f2d4" width="300">
 
+<br>
 
 * `git pull` <br>
 
