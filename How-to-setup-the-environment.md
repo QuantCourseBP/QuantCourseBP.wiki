@@ -2,6 +2,11 @@ Table of content:
 
 * [Setup your own workspace](#setup-your-own-workspace)
     * [How to setup Git?](#how-to-setup-git)
+        * [How to setup SSH](#how-to-setup-ssh)
+        * [Cloning our repository](#cloning-our-repository)
+    * [How to setup the Python environment?](#how-to-setup-the-python-environment)
+        * [Create our virtual env](#create-our-virtual-env)
+* [Trouble-shooting](#trouble-shooting)
 
 # Setup your own workspace
 
