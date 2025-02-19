@@ -56,7 +56,7 @@ Let's see what are the most frequently used commands of Git.
 * `git clone <url-of-our-repo>` <br>
 Clones the remote repository, creates the working directory from the 'master' branch and sets tracking for each branch which exists in the remote. <br>
     For more details, check our [How to setup Git?](https://github.com/QuantCourseBP/QuantCourseBP/wiki/How-to-setup-the-environment#how-to-setup-git) page. <br>
-    <img src="https://github.com/user-attachments/assets/ab04f28d-8663-43a6-a959-51e6dcaa49ef" width="600">
+    <img src="https://github.com/user-attachments/assets/ab04f28d-8663-43a6-a959-51e6dcaa49ef" width="500">
 
 <br>
 
@@ -65,13 +65,13 @@ Update specific files of the working directory or switch it completely to anothe
 Options:
     * `git checkout -b <new-branch-name>`
     Create a new branch, copying the history of the currently checked-out branch. <br>
-    <img src="https://github.com/user-attachments/assets/3062349f-1fef-46b2-bf38-7e1ec144d425" width="400">
+    <img src="https://github.com/user-attachments/assets/3062349f-1fef-46b2-bf38-7e1ec144d425" width="500">
 
 > :white_check_mark: The top commit of the currently checked-out branch is usually referred as `HEAD`.
 <br>
 
 * `git log` <br>
-Show the commit log on the HEAD branch.
+Show the commit log on the HEAD branch. Useful when you need to identify a commit. For each commit, Git generates a unique, 40-character long hash called the `commit hash`.
 <img src="https://github.com/user-attachments/assets/faf7c891-9f23-4388-b63e-74b53c5031e9" width="600"> <br>
 
 
