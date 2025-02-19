@@ -106,12 +106,19 @@ Options:
 <br>
 
 * `git diff` <br>
-Show changes e.g. between the working directory and the staging area (this is the default, but there are many options).
+Show changes e.g. between the working directory and the staging area (this is the default, but there are many options). Git always shows the new lines as green, and the removed lines as red.
 <img src="https://github.com/user-attachments/assets/9a4c48db-4d9e-4d86-8676-afcd467e6d96" width="500"> <br>
-*For example, on the above screenshot, we see the newly added line in the 'requirements.txt' file, but no change from the 'README.md' file (since it is staged). Git always shows the new lines as green, and the removed lines as red.*
+*For example, on the above screenshot, we see the newly added line in the 'requirements.txt' file, but no change from the 'README.md' file (since it is staged).*
 
+<br>
 
-* `git commit` <br>
+* `git commit -m <commit-message>` <br>
+Create a commit from the changes in the staging area with the given commit message. <br>
+:exclamation: Please, always create a meaningful commit message (to ease to work of others and your future self). <br>
+<img src="https://github.com/user-attachments/assets/3f930acc-5550-48b4-9bde-963e36e4b787" width="500"> <br>
+*On the above screenshot, a new commit was created and put on the top of the currently checked-out branch.*
+
+<br>
 
 * `git branch` <br>
 
