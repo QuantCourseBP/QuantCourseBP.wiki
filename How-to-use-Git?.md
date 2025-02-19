@@ -46,7 +46,7 @@ Any files in your working directory can have two states: either `tracked` or `un
 
 <img src="https://github.com/user-attachments/assets/399a5087-3266-4c6e-90e0-65dad0968d74" width="600">
 
-For example, on the above screenshot, the changed tracked files are listed under the 'Changes not staged for commit', while the untracked files (which must be staged to become tracked) are showed under 'Untracked files'.
+*For example, on the above screenshot, the changed tracked files are listed under the 'Changes not staged for commit', while the untracked files (which must be staged to become tracked) are showed under 'Untracked files'.*
 
 
 ### The most important Git commands
@@ -77,8 +77,8 @@ Show the commit log on the HEAD branch. Useful when you need to identify a commi
 
 * `git status` <br>
 Display paths that have diffs either to the HEAD (committed code of the currenlty check-out branch) or the staging area. Untracked files are also listed. <br>
-<img src="https://github.com/user-attachments/assets/58c202ad-a183-457e-b156-38f9c9a6b597" width="600"> <br>
-E.g. on the above screenshot, the files under 'Changes to be committed' are the staged files, the ones 'Changes not staged for commit' are the unstaged diffs, and the untracked files are also shown.
+<img src="https://github.com/user-attachments/assets/58c202ad-a183-457e-b156-38f9c9a6b597" width="400"> <br>
+*E.g. on the above screenshot, the files under 'Changes to be committed' are the staged files, the ones 'Changes not staged for commit' are the unstaged diffs, and the untracked files are also shown.*
 
 
 
