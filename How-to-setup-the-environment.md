@@ -1,7 +1,7 @@
 Table of content:
 
 * [Setup your own workspace](#setup-your-own-workspace)
-    * [How to setup Git?](#how-to-setup-git?)
+    * [How to setup Git?](#how-to-setup-git)
 
 # Setup your own workspace
 
