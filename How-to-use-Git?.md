@@ -55,6 +55,8 @@ Any files in your working directory can have two states: either `tracked` or `un
 
 Let's see what are the most frequently used commands of Git.
 
+> :muscle: PRO TIP: you can pass `-h` to any commands to open the manual of the particular function
+
 * `git clone <url-of-our-repo>` <br>
 Clones the remote repository, creates the working directory from the 'master' branch and sets tracking for each branch which exists in the remote. <br>
 For more details, check our [How to setup Git?](https://github.com/QuantCourseBP/QuantCourseBP/wiki/How-to-setup-the-environment#how-to-setup-git) page. 
