@@ -2,7 +2,8 @@ Table of content:
 
 * [What is Git?](#what-is-git)
     * [The structure of a Git project](#the-structure-of-a-git-project)
-        * [File tracking](#file-tracking)
+    * [File tracking](#file-tracking)
+* [The most important Git commands](#the-most-important-git-commands)
 
 ## What is Git?
 
@@ -38,7 +39,7 @@ Let's say it is represented by the `.git` folder in your local folder (which can
     * **Staging Area** (also called 'Index'): <br>
 Whatever is ready to be published i.e. to be wrapped in a commit, can be put in a prepared state. The code changes that you 'stage' would still be uncommitted, but won't be considered e.g. when you check the diffs in your working directory (example can be found later). Anything you would like to wrap in the next commit, need to be staged first.
 
-#### File tracking
+### File tracking
 
 :exclamation: Important to note that **Git does not track folders, only files**. Adding an empty directory won't be a change which Git recognizes.
 
@@ -56,8 +57,8 @@ Let's see what are the most frequently used commands of Git.
 
 * `git clone <url-of-our-repo>` <br>
 Clones the remote repository, creates the working directory from the 'master' branch and sets tracking for each branch which exists in the remote. <br>
-For more details, check our [How to setup Git?](https://github.com/QuantCourseBP/QuantCourseBP/wiki/How-to-setup-the-environment#how-to-setup-git) page. <br>
-<img src="https://github.com/user-attachments/assets/ab04f28d-8663-43a6-a959-51e6dcaa49ef" width="500">
+For more details, check our [How to setup Git?](https://github.com/QuantCourseBP/QuantCourseBP/wiki/How-to-setup-the-environment#how-to-setup-git) page. 
+    <img src="https://github.com/user-attachments/assets/ab04f28d-8663-43a6-a959-51e6dcaa49ef" width="500">
 
 <br>
 
@@ -99,7 +100,7 @@ Options:
 
 * `git reset` <br>
 Unstage everything in the staging area. <br>
-<img src="https://github.com/user-attachments/assets/f5b983e4-de57-4a78-892d-3bcdb31f79a4" width="400"> <br>
+<img src="https://github.com/user-attachments/assets/f5b983e4-de57-4a78-892d-3bcdb31f79a4" width="500"> <br>
 Options:
     * `git reset <paths-of-files>` <br>
     Only unstage the selected files.
@@ -116,7 +117,7 @@ Show changes e.g. between the working directory and the staging area (this is th
 * `git commit -m <commit-message>` <br>
 Create a commit from the changes in the staging area with the given commit message. <br>
 :exclamation: Please, always create a meaningful commit message (to ease to work of others and your future self). <br>
-<img src="https://github.com/user-attachments/assets/3f930acc-5550-48b4-9bde-963e36e4b787" width="500"> <br>
+<img src="https://github.com/user-attachments/assets/3f930acc-5550-48b4-9bde-963e36e4b787" width="600"> <br>
 *On the above screenshot, a new commit was created and put on the top of the currently checked-out branch.*
 
 <br>
@@ -137,5 +138,5 @@ This is a composite command: first it fetches information from the remote reposi
 Publish your commits to the remote repository. After this command, you can check your contribution via GitHub and it will be available for others to checkout. <br><br>
 Options:
     * `git push -u origin <your-branch-name>` <br>
-    You need to use this when you have a completely new branch locally, which was not yet pushed to the remote. `-u` translates to '--set-upstream', and with this command, you tell Git what branch needs to be created on the remote and to connect your local branch with it.
-    <img src="https://github.com/user-attachments/assets/46e0003b-2bf1-4ee2-9707-e60fd11066a2" width="500"> <br>
+    You need to use this when you have a completely new branch locally, which was not yet pushed to the remote. `-u` translates to '--set-upstream', and with this command, you tell Git what branch needs to be created on the remote and to connect your local branch with it. <br>
+    <img src="https://github.com/user-attachments/assets/46e0003b-2bf1-4ee2-9707-e60fd11066a2" width="600"> <br>
