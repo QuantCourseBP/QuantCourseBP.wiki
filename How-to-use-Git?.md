@@ -122,7 +122,7 @@ Create a commit from the changes in the staging area with the given commit messa
 <br>
 
 * `git branch` <br>
-List branches which were already checked-out locally. <br>
+List branches which were already checked-out locally.
 <img src="https://github.com/user-attachments/assets/caa5f70b-d774-40a1-a96a-9305dfa3f2d4" width="300">
 
 <br>
