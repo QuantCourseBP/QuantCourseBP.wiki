@@ -56,17 +56,17 @@ Let's see what are the most frequently used commands of Git.
 
 * `git clone <url-of-our-repo>` <br>
 Clones the remote repository, creates the working directory from the 'master' branch and sets tracking for each branch which exists in the remote. <br>
-    For more details, check our [How to setup Git?](https://github.com/QuantCourseBP/QuantCourseBP/wiki/How-to-setup-the-environment#how-to-setup-git) page. <br>
-    <img src="https://github.com/user-attachments/assets/ab04f28d-8663-43a6-a959-51e6dcaa49ef" width="500">
+For more details, check our [How to setup Git?](https://github.com/QuantCourseBP/QuantCourseBP/wiki/How-to-setup-the-environment#how-to-setup-git) page. <br>
+<img src="https://github.com/user-attachments/assets/ab04f28d-8663-43a6-a959-51e6dcaa49ef" width="500">
 
 <br>
 
 * `git checkout <branch-name>` <br>
-Update specific files of the working directory or switch it completely to another branch. <br><br>
+Update the working directory completely to another branch. <br><br>
 Options:
     * `git checkout -b <new-branch-name>` <br>
     Create a new branch, copying the history of the currently checked-out branch. <br>
-    <img src="https://github.com/user-attachments/assets/3062349f-1fef-46b2-bf38-7e1ec144d425" width="500">
+    <img src="https://github.com/user-attachments/assets/3062349f-1fef-46b2-bf38-7e1ec144d425" width="500"> <br>
 
 > :white_check_mark: The top commit of the currently checked-out branch is usually referred as `HEAD`.
 <br>
@@ -85,7 +85,7 @@ Display paths that have diffs either to the HEAD (committed code of the currenlt
 <br>
 
 * `git add` <br>
-Stages the specified files. It can be performed as many times you need before a commit. <br><br>
+In general, stages the specified files. It can be performed as many times you need before a commit. <br><br>
 Options:
     * `git add -u` <br>
     Stages all the diffs in the tracked files.
@@ -121,6 +121,9 @@ Create a commit from the changes in the staging area with the given commit messa
 <br>
 
 * `git branch` <br>
+List branches which were already checked-out locally. 
+<img src="https://github.com/user-attachments/assets/caa5f70b-d774-40a1-a96a-9305dfa3f2d4" width="400"> <br>
+
 
 * `git pull` <br>
 
