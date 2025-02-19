@@ -64,7 +64,7 @@ Clones the remote repository, creates the working directory from the 'master' br
 * `git checkout <branch-name>` <br>
 Update specific files of the working directory or switch it completely to another branch. <br><br>
 Options:
-    * `git checkout -b <new-branch-name>`
+    * `git checkout -b <new-branch-name>` <br>
     Create a new branch, copying the history of the currently checked-out branch. <br>
     <img src="https://github.com/user-attachments/assets/3062349f-1fef-46b2-bf38-7e1ec144d425" width="500">
 
@@ -73,34 +73,42 @@ Options:
 
 * `git log` <br>
 Show the commit log on the HEAD branch. Useful when you need to identify a commit or need to see the different branch states. For each commit, Git generates a unique, 40-character long hash called the `commit hash`.
-<img src="https://github.com/user-attachments/assets/faf7c891-9f23-4388-b63e-74b53c5031e9" width="600"> <br>
+<img src="https://github.com/user-attachments/assets/faf7c891-9f23-4388-b63e-74b53c5031e9" width="800"> <br>
 
 <br>
 
 * `git status` <br>
 Display paths that have diffs either to the HEAD (committed code of the currenlty check-out branch) or the staging area. Untracked files are also listed. <br>
-<img src="https://github.com/user-attachments/assets/58c202ad-a183-457e-b156-38f9c9a6b597" width="400"> <br>
+<img src="https://github.com/user-attachments/assets/58c202ad-a183-457e-b156-38f9c9a6b597" width="500"> <br>
 *E.g. on the above screenshot, the files under 'Changes to be committed' are the staged files, the ones 'Changes not staged for commit' are the unstaged diffs, and the untracked files are listed on the bottom.*
 
 <br>
 
-
-
 * `git add` <br>
 Stages the specified files. It can be performed as many times you need before a commit. <br><br>
 Options:
-    * `git add -u`
+    * `git add -u` <br>
     Stages all the diffs in the tracked files.
-    * `git add <paths-of-files>`
-    Stages all the specified files or all files in the specified folders, including untracked files. Paths need to be separated by spaces.
+    * `git add <paths-of-files>` <br>
+    Stages all the specified files or all files in the specified folders, including untracked files. Paths need to be separated by spaces. <br>
     <img src="https://github.com/user-attachments/assets/f330aa98-0fa7-40b4-b863-ef23abcd92d2" width="400"> <br>
     *E.g. on the above screenshot, the tracked 'requirements.txt' is staged which appears as a 'modified' file in the staging area, and the untracked 'kutya.txt' is staged as well which appears as a 'new file'.*
 
+<br>
 
+* `git reset` <br>
+Unstage everything in the staging area. <br>
+<img src="https://github.com/user-attachments/assets/f5b983e4-de57-4a78-892d-3bcdb31f79a4" width="400"> <br>
+Options:
+    * `git reset <paths-of-files>` <br>
+    Only unstage the selected files.
 
+<br>
 
 * `git diff` <br>
-
+Show changes e.g. between the working directory and the staging area (this is the default, but there are many options).
+<img src="https://github.com/user-attachments/assets/9a4c48db-4d9e-4d86-8676-afcd467e6d96" width="500"> <br>
+*For example, on the above screenshot, we see the newly added line in the 'requirements.txt' file, but no change from the 'README.md' file (since it is staged). Git always shows the new lines as green, and the removed lines as red.*
 
 
 * `git commit` <br>
